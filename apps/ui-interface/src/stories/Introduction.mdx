@@ -1,0 +1,74 @@
+import { Meta } from "@storybook/blocks";
+
+<Meta title="Preview/预览" id="preview" />
+
+# 欢迎使用 SWS UI 组件库
+
+基于 Radix Themes 的 React 组件库，支持 TypeScript 与 Tailwind CSS 工作流。
+
+## ✨ 特性
+
+- 🐒 Tailwind CSS - 实用优先的样式系统
+- 🧩 Radix UI - 无障碍的底层组件
+- 📘 TypeScript - 完整的类型支持
+- 🧰 Monorepo - 使用 pnpm workspace 管理
+- 📚 Storybook - 交互式组件文档
+
+## 📦 已有组件
+
+### 基础与排版
+
+- `Box` / `Text` / `Heading` / `Link` / `Code`
+- `Separator` / `Kbd` / `Quote` / `Blockquote` / `Em` / `Strong`
+- `VisuallyHidden`
+
+### 布局
+
+- `Flex` / `Grid` / `Container` / `Section`
+- `Inset` / `AspectRatio` / `ScrollArea`
+
+### 表单与输入
+
+- `Button` / `IconButton`
+- `Input` / `TextField` / `TextArea`
+- `Select` / `Checkbox` / `CheckboxGroup` / `CheckboxCards`
+- `Radio` / `RadioGroup` / `RadioCards`
+- `Switch` / `Slider` / `SegmentedControl`
+
+### 反馈与状态
+
+- `Badge` / `Callout`
+- `Progress` / `Spinner` / `Skeleton`
+
+### 数据展示
+
+- `Card` / `Table` / `DataList` / `Avatar`
+
+### 弹层与交互
+
+- `Dialog` / `AlertDialog` / `Popover` / `Tooltip`
+- `HoverCard` / `DropdownMenu` / `ContextMenu`
+- `Tabs` / `TabNav`
+
+### 工具
+
+- `Portal` / `Slot` / `Reset` / `AccessibleIcon`
+- `Theme` / `ThemePanel`
+
+## 🚀 快速开始
+
+```tsx
+import { Button, Input } from "@sws/ui";
+
+function App() {
+  return (
+    <div>
+      <Button variant="solid" size="2" color="blue">
+        点击我
+      </Button>
+
+      <Input placeholder="请输入用户名" size="2" radius="large" />
+    </div>
+  );
+}
+```
